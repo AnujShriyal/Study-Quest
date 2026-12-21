@@ -9,8 +9,6 @@ a compact always-on-top overlay keeps the timer within reach.
 **Storage:** Local JSON file. The app runs fully offline; the optional Friends
 leaderboard syncs aggregate stats through a tiny server you deploy once.
 
-![Study Quest dashboard](docs/screenshots/dashboard-overview.png)
-
 ## Contents
 
 - [Features](#features)
